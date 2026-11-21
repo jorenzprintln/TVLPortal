@@ -13,6 +13,12 @@ import {
   SiGoogleclassroom,
 } from "react-icons/si";
 
+const teacherLinks = {
+  facebook: "https://www.facebook.com/mariazia.duran.9",
+  messenger: "https://m.me/mariazia.duran.9",
+  gmail: "https://mail.google.com/mail/?view=cm&fs=1&to=mariazia.duran%40deped.gov.ph",
+};
+
 function Footer() {
   const currentYear = new Date().getFullYear();
 
@@ -108,7 +114,7 @@ function Footer() {
 
               {/* Facebook */}
               <a
-                href="#"
+                href={teacherLinks.facebook}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Facebook"
@@ -119,7 +125,7 @@ function Footer() {
 
               {/* Messenger */}
               <a
-                href="#"
+                href={teacherLinks.messenger}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Messenger"
@@ -130,7 +136,9 @@ function Footer() {
 
               {/* Gmail */}
               <a
-                href="#"
+                href={teacherLinks.gmail}
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="Gmail"
                 className="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center hover:bg-blue-800 hover:text-white transition-colors"
               >
@@ -139,9 +147,7 @@ function Footer() {
 
               {/* Google Classroom */}
               <a
-                href="#"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#classroom-links"
                 aria-label="Google Classroom"
                 className="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center hover:bg-blue-800 hover:text-white transition-colors"
               >

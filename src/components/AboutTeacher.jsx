@@ -1,25 +1,26 @@
 import {
-  UserRound,
   BookOpen,
   Wrench,
   Users,
   BriefcaseBusiness,
 } from "lucide-react";
 
+import teacherPhoto from "../assets/profile-pic-fotor-enhance-20261107124238.jpg";
+
 import {
   FaFacebookF,
   FaFacebookMessenger,
-} from "react-icons/fa";
+} from "react-icons/fa";  
 
 import {
   SiGmail,
-} from "react-icons/si";
+} from "react-icons/si";    
 
 const teacher = {
-  name: "Shah Duran",
+  name: "Maria Zia Duran",
   role: "TVL Teacher",
 
-  bio: "Welcome! I’m Shah Duran, a Technical-Vocational-Livelihood (TVL) teacher committed to helping students develop practical skills, explore their interests, and prepare for future opportunities.",
+  bio: "Welcome! I’m Maria Zia Duran, a Technical-Vocational-Livelihood (TVL) teacher committed to helping students develop practical skills, explore their interests, and prepare for future opportunities.",
 
   description:
     "This learning portal provides students with convenient access to learning resources, important links, and communication channels in one place.",
@@ -43,10 +44,14 @@ const teacher = {
     },
   ],
 
-  facebook: "#",
-  messenger: "#",
-  gmail: "#",
+  facebook: "https://www.facebook.com/mariazia.duran.9",
+  messenger: "https://m.me/mariazia.duran.9",
+  gmail: "mariazia.duran@deped.gov.ph",
 };
+
+const composeEmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
+  teacher.gmail
+)}`;
 
 function AboutTeacher() {
   return (
@@ -82,24 +87,12 @@ function AboutTeacher() {
             {/* Decorative Shape */}
             <div className="absolute -inset-2 rounded-[1.5rem] bg-blue-100 rotate-2" />
 
-            {/* Photo Placeholder */}
-            <div className="relative w-56 h-64 sm:w-60 sm:h-68 rounded-[1.5rem] bg-white border border-slate-200 shadow-md flex flex-col items-center justify-center">
-
-            <div className="w-24 h-24 rounded-full bg-blue-100 flex items-center justify-center mb-3">
-                <UserRound
-                size={44}
-                className="text-blue-800"
-                />
-            </div>
-
-            <p className="text-sm font-medium text-slate-500">
-                Teacher Photo
-            </p>
-
-            <p className="text-xs text-slate-400 mt-1">
-                Placeholder
-            </p>
-
+            <div className="relative w-56 h-64 sm:w-60 sm:h-68 rounded-[1.5rem] bg-white border border-slate-200 shadow-md overflow-hidden">
+              <img
+                src={teacherPhoto}
+                alt={`${teacher.name} - ${teacher.role}`}
+                className="w-full h-full object-cover object-top"
+              />
             </div>
         </div>
         </div>
@@ -205,7 +198,10 @@ function AboutTeacher() {
 
             {/* Gmail */}
             <a
-              href={teacher.gmail}
+              href={composeEmailUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Compose an email to ${teacher.gmail}`}
               className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white text-blue-900 text-sm font-semibold hover:bg-blue-50 transition-colors"
             >
               <SiGmail size={17} />

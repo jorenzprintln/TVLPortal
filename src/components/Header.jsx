@@ -59,9 +59,7 @@ function Header() {
           {/* Desktop Google Classroom Button */}
           <div className="hidden md:block">
             <a
-              href="#"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#classroom-links"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-blue-900 text-white text-sm font-medium hover:bg-blue-800 transition"
             >
               Google Classroom
@@ -108,9 +106,8 @@ function Header() {
               </a>
 
               <a
-                href="#"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#classroom-links"
+                onClick={() => setIsOpen(false)}
                 className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-blue-900 text-white text-sm font-medium"
               >
                 Google Classroom
