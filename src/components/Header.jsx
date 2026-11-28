@@ -11,9 +11,11 @@ function Header() {
 
           {/* Logo */}
           <a href="#" className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-lg bg-blue-900 flex items-center justify-center">
-              <span className="text-white font-bold text-lg">TVL</span>
-            </div>
+            <img
+              src="/tvl-logo.svg"
+              alt="TVL logo"
+              className="w-10 h-10 rounded-lg"
+            />
 
             <div>
               <h1 className="text-lg font-bold text-slate-900">
