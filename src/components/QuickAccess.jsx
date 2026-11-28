@@ -34,16 +34,10 @@ const classroomGroups = [
     name: "ALS 12 HUMSS",
     subjects: [
       {
-        name: "Media & Information Literacy",
-        href: null,
+        name: "ALS 12 HUMSS Classroom",
+        href: "https://classroom.google.com/c/ODkwNDU4MTQwMDM4?cjc=6gx5ww3t",
         image:
           "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=80",
-      },
-      {
-        name: "Trends, Networks & Critical Thinking Skills in the 21st Century",
-        href: null,
-        image:
-          "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80",
       },
     ],
   },
